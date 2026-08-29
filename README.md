@@ -1,8 +1,8 @@
 # 💻 Olá, eu sou a Júlia!
-👩🏻‍💻 - Estudante de Desenvolvimento de Sistemas
-🎯 - Focada em Python, HTML e CSS
-📝 - Preparando-me para o mercado de tecnologia!
-📲 - Contato: juliaoliveirafunes@gmail.com
+- 👩🏻‍💻 Estudante de Desenvolvimento de Sistemas
+- 🎯 Focada em Python, HTML e CSS
+- 📝 Preparando-me para o mercado de tecnologia!
+- 📲 Contato: juliaoliveirafunes@gmail.com
 
 ## 🤝🏻 Como me encontrar
 [![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-thebadge&logo=gmail&logoColor=white)](mailto:juliaoliveirafunes@gmail.com) 
